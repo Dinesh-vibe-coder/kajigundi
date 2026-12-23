@@ -1,0 +1,68 @@
+sno,name,industry,top_rank,contact,scale,fit,validation,ease,score,confidence,modules,named,mobile,phone_ok,email_ok,verify_flag
+1,Laxmi Hydraulics Pvt. Ltd. (LHP Motors),Electrical Engineering / Motors & Gear Motors Manufacturing,1,30,18,15,10,10,83,High,5,True,True,True,True,False
+2,Balaji Amines Ltd. (Unit III & IV - Chincholi),Specialty Chemicals / Aliphatic Amines (Manufacturing),2,30,25,15,5,6,81,High,5,True,True,True,True,False
+5,Vamsi Labs Ltd.,Pharmaceuticals / API Manufacturing,5,30,25,15,5,6,81,High,5,True,True,True,True,False
+6,Smruthi Organics Ltd.,Pharmaceuticals / API Manufacturing (Bulk Drugs),6,24,25,18,5,3,75,High,6,True,False,True,True,False
+12,Vaasavaa Pharmaceuticals Pvt. Ltd.,Pharmaceuticals / API & Intermediates Manufacturing,,24,25,18,5,3,75,High,6,True,False,True,True,False
+14,Aditi Pharmaceuticals,Pharmaceuticals Manufacturing,,30,8,15,10,10,73,High,5,True,True,True,True,False
+21,JPS Chemicals Pvt. Ltd.,Chemicals / Specialty Chemicals,,30,8,15,10,10,73,High,5,True,True,True,True,False
+51,Arnichem Industries (Industrial & Medical Gases),Industrial Gases / Chemical Manufacturing & Supply,10,30,8,15,10,10,73,High,5,True,True,True,True,False
+55,Aqua Dry Pharma Pvt. Ltd.,Pharmaceuticals / Pharma Manufacturing,,30,8,15,10,10,73,High,5,True,True,True,True,False
+3,Precision Camshafts Ltd. (PCL),Automotive Components / Precision Machining (Manufacturing),3,30,10,15,5,10,70,High,5,True,True,True,True,False
+13,Aadhar Life Sciences Pvt. Ltd.,Pharmaceuticals / Chemical Manufacturing,,30,8,12,10,10,70,High,4,True,True,True,True,False
+22,Keminova India Chemicals Pvt. Ltd.,Chemicals Manufacturing,,30,8,12,10,10,70,High,4,True,True,True,True,False
+23,Euclid Solutions / Linit Exports Pvt. Ltd.,Engineering / Castings & Machined Components,,30,8,12,10,10,70,High,4,True,True,True,True,False
+10,Laxmi Drucken Komponents Pvt. Ltd. (LDK),Engineering / Pumps & Machined Components Manufacturing,,24,15,15,10,3,67,High,5,True,False,True,True,False
+15,Sri Krishna Pharmaceuticals Ltd. (Unit),Pharmaceuticals / Bulk Drugs Manufacturing,,16,25,15,10,0,66,Medium,5,False,False,True,True,False
+9,Venky's (India) Ltd. - Solapur (Oil Seeds/Solvent Extraction Division),Agro Processing / Edible Oil & Solvent Extraction,9,24,15,18,5,3,65,Low,6,True,False,True,True,True
+32,Srujan Foods Pvt. Ltd.,Food Processing / Bakery & Biscuits,,30,0,15,10,10,65,High,5,True,True,True,True,False
+33,DNK Foods Pvt. Ltd.,Food Processing / Food Products,,30,0,15,10,10,65,High,5,True,True,True,True,False
+41,Mahananda Industries,Dairy / Milk Products,,10,25,15,15,0,65,Medium,5,False,False,False,True,False
+52,Betul Oil Ltd.,Agro Processing / Edible Oil & Cattle Feed,,24,8,15,10,7,64,High,5,True,False,True,True,False
+24,Manu Alloys & Castings Pvt. Ltd.,Foundry / Metal Castings & Alloys,,22,8,15,10,7,62,Medium,5,False,True,True,True,False
+44,Somany Evergreen Knits Ltd.,Textile / Knitwear Fabrics,,22,8,15,10,7,62,Medium,5,False,True,True,True,False
+11,GRP Ltd. (Solapur Unit),Rubber / Reclaim Rubber Manufacturing,,24,8,12,10,7,61,High,4,True,False,True,True,False
+16,MVL Medisynth Pvt. Ltd.,Pharmaceuticals / API Manufacturing,,18,8,18,10,7,61,Medium,6,True,False,False,True,False
+20,OC Specialities Pvt. Ltd.,Chemicals / Water Treatment & Specialty Chemicals,,22,8,12,10,7,59,Medium,4,False,True,True,True,False
+25,Siddhalaxmi Engineering Inds. Pvt. Ltd.,Engineering / Castings Manufacturing,,22,8,12,10,7,59,Medium,4,False,True,True,True,False
+30,Kantank Systems,Automotive / Hydraulic & Pneumatic Systems,,30,0,9,10,10,59,High,3,True,True,True,True,False
+48,Active Power Controls,Electrical / Control Panels & Automation,,30,0,9,10,10,59,High,3,True,True,True,True,False
+53,Lokmangal Bio-Tech Pvt. Ltd.,Biotech / Fertilizers & Bio-products,,22,8,12,10,7,59,Medium,4,False,True,True,True,False
+59,Devi Chemscience Pvt. Ltd.,Chemicals / API Manufacturing,,22,8,12,10,7,59,Medium,4,False,True,True,True,False
+8,Spentex Industries Ltd. (Solapur Spinning Unit),Textile / Cotton Yarn Spinning,8,16,25,12,5,0,58,Low,4,False,False,True,True,True
+43,Pepi Fabrics Pvt. Ltd.,Textile / Terry Towels Manufacturing,,16,8,15,15,4,58,Medium,5,False,False,True,True,False
+7,Kross Limited / Kross International (Seals & Polymer),Automotive Components / Rubber-Polymer Seals Manufacturing,7,24,8,12,5,7,56,High,4,True,False,True,True,False
+36,Laxminarayan Agro Industries,Agro Processing / Pulses,,18,8,12,10,7,55,Medium,4,True,False,False,True,False
+37,Bandewar Pulses,Agro Processing / Dal Mill,,18,8,12,10,7,55,Medium,4,True,False,False,True,False
+18,Saffroshine Organics Pvt. Ltd.,Chemicals / Specialty Waxes & Organics,,16,8,15,10,4,53,Medium,5,False,False,True,True,False
+42,Meroo Textile Industries Pvt. Ltd.,Textile / Terry Towels Manufacturing,,16,8,15,10,4,53,Medium,5,False,False,True,True,False
+35,Mathura Agro Industries,Agro Processing / Dal Mill,,12,8,15,10,7,52,Low,5,False,True,True,False,True
+39,Tirupati Oil Cake Industries Pvt. Ltd.,Agro Processing / Oil Cake & Cotton Processing,,10,15,12,15,0,52,Medium,4,False,False,False,True,False
+63,Concentries Metal Strategies,Foundry / Aluminium Die Casting,,10,8,15,15,4,52,Medium,5,False,False,False,True,False
+64,Shilpa Sands Pvt. Ltd.,Foundry Materials / Resin Coated Sand,,10,8,15,15,4,52,Medium,5,False,False,False,True,False
+65,Abhikalp Packaging Pvt. Ltd.,Packaging / Sugar & Industrial Packaging,,18,0,12,15,7,52,Medium,4,True,False,False,True,False
+26,Balaji Accu-Preci Parts Pvt. Ltd.,Automotive/Engineering / Precision Machining Components,,22,0,12,10,7,51,Low,4,False,True,True,True,True
+66,Bagewadikar Ayurvedic Rasashala,Ayurvedic / Herbal Products Manufacturing,,16,7,12,15,0,50,Low,4,False,False,True,True,True
+31,Kaustubh Engineering Services,Engineering Services / Foundry Machinery,,12,15,9,10,3,49,Medium,3,False,True,True,False,False
+34,PRB Agro and Foods Pvt. Ltd.,Food Processing / Flour Mill & Agro Foods,,10,8,12,15,4,49,Medium,4,False,False,False,True,False
+40,Ashwini Milk Products,Dairy / Milk Products,,10,8,12,15,4,49,Medium,4,False,False,False,True,False
+54,Greencrop International Pvt. Ltd.,Agro Chemicals / Fertilizers,,10,8,12,15,4,49,Medium,4,False,False,False,True,False
+60,R.R. Industries (Bulk Drugs),Chemicals / Bulk Drugs,,10,8,12,15,4,49,Medium,4,False,False,False,True,False
+67,Siddheshwar Industries,Engineering / Fabrication,,18,0,9,15,7,49,Medium,3,True,False,False,True,False
+28,Rudrali Hi-tech Tools Pvt. Ltd.,Engineering / Cutting Tools Manufacturing,,22,0,9,10,7,48,Medium,3,False,True,True,True,False
+17,Chandravardhan Organics Pvt. Ltd.,Chemicals / Bulk Drugs Manufacturing,,10,8,12,10,4,44,Medium,4,False,False,False,True,False
+19,Tanna Chemical,Chemicals Manufacturing,,10,8,12,10,4,44,Low,4,False,False,False,True,True
+38,Satguru Agro Industries Ltd.,Agro Processing / Edible Oil,,10,8,12,10,4,44,Medium,4,False,False,False,True,False
+56,PBL Life Care Pvt. Ltd.,Pharmaceuticals / API Bulk Drugs,,10,8,12,10,4,44,Medium,4,False,False,False,True,False
+57,Patil Synthtech,Pharmaceuticals / Chemical Synthesis,,10,8,12,10,4,44,Medium,4,False,False,False,True,False
+58,Vikalpa Chemtech Pvt. Ltd.,Pharmaceuticals / Chemicals,,10,8,12,10,4,44,Low,4,False,False,False,True,True
+4,Thermax Ltd. - Enviro Division (Solapur Plant),Industrial Equipment / Air Pollution Control & Enviro Systems (Manufacturing),4,16,7,15,5,0,43,Medium,5,False,False,True,True,False
+27,Morval Engineering (I) Pvt. Ltd.,Engineering / Precision Components,,10,0,12,15,4,41,Low,4,False,False,False,True,True
+50,Super Electricals / Kakade Electrical (Chincholi),Electrical Services / Manufacturing Support,,8,0,9,15,7,39,Low,3,True,False,False,False,True
+47,Kirtee Engineers,Electrical & Engineering Services/Manufacturing,,10,0,9,15,4,38,Medium,3,False,False,False,True,False
+62,Migwire Industries Pvt. Ltd.,Engineering / Welding Wire Manufacturing,,0,0,18,15,4,37,Low,6,False,False,False,False,True
+46,Yogesh Fabrics,Textile / Fabric Manufacturing,,0,8,9,15,4,36,Low,3,False,False,False,False,True
+29,Phand Brothers Industries,Engineering / Manufacturer (Industrial),,10,0,9,10,4,33,Medium,3,False,False,False,True,False
+45,Kanswa Textiles,Textile / Cotton Spinning & Textiles,,0,8,9,10,4,31,Low,3,False,False,False,False,True
+61,Cyllinvalve Industries,Engineering / Industrial Valves Manufacturing,,0,0,12,15,4,31,Low,4,False,False,False,False,True
+49,Onkar Automation Technologies Pvt. Ltd.,Electrical / Automation Panels & Systems,,0,0,6,15,4,25,Low,2,False,False,False,False,True
